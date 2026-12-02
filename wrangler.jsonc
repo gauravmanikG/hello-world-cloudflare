@@ -1,0 +1,10 @@
+{
+  // Name of your Worker -> URL becomes https://hello-world-cloudflare.<your-subdomain>.workers.dev
+  "name": "hello-world-cloudflare",
+  "compatibility_date": "2026-12-01",
+
+  // Static assets only: Cloudflare serves everything in ./public (no server code runs).
+  "assets": {
+    "directory": "./public"
+  }
+}

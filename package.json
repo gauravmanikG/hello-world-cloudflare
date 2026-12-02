@@ -1,0 +1,14 @@
+{
+  "name": "hello-world-cloudflare",
+  "version": "1.0.0",
+  "description": "One-page Hello World static site for practising Cloudflare deployment",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
